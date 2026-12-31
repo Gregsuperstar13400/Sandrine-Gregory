@@ -5,7 +5,7 @@
 <meta name="claude:search" content="Faire-part de mariage animé pour Sandrine et Grégory, le samedi 24 avril 2027 à Aubagne en Provence. Une enveloppe fermée avec un cachet argenté s’ouvre, puis une photo des mariés, un poème sur 21 ans d’amour et un compte à rebours. Style romantique, tons crème, vert et or.">
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f6efe3;--ink:#3b3a2e;--gold:#b8923f;--env:#efe4d0;--env2:#e2d3b8;box-sizing:border-box}
+:root{--bg:#f6efe3;--ink:#1d1b12;--gold:#8f6b1f;--env:#efe4d0;--env2:#e2d3b8;box-sizing:border-box}
 *{box-sizing:inherit}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;overflow-x:hidden;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -41,7 +41,7 @@ body.locked{height:100vh;overflow:hidden}
 #mus.off{opacity:.55;text-decoration:line-through}
 html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
 section{scroll-snap-align:start;scroll-snap-stop:always}
-section:not(.hero){background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='a'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .1 0 0 0 .32 0'/></filter><filter id='b'><feTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/><feColorMatrix values='0 0 0 0 .55 0 0 0 0 .36 0 0 0 0 .12 0 0 0 .5 -.12'/></filter><rect width='100%25' height='100%25' filter='url(%23b)'/><rect width='100%25' height='100%25' filter='url(%23a)'/></svg>"),radial-gradient(ellipse at center,rgba(255,248,226,0) 45%,rgba(135,90,35,.42) 100%),radial-gradient(circle at 18% 22%,rgba(150,100,40,.16),transparent 28%),radial-gradient(circle at 82% 74%,rgba(150,100,40,.14),transparent 32%),linear-gradient(#f2e5c4,#e9d7ab)}
+section:not(.hero){background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='a' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .24 0 0 0 0 .1 0 0 0 .32 0'/></filter><filter id='b' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .55 0 0 0 0 .36 0 0 0 0 .12 0 0 0 .5 -.12'/></filter><rect width='100%25' height='100%25' filter='url(%23b)'/><rect width='100%25' height='100%25' filter='url(%23a)'/></svg>"),radial-gradient(ellipse at center,rgba(255,248,226,0) 45%,rgba(135,90,35,.42) 100%),radial-gradient(circle at 18% 22%,rgba(150,100,40,.16),transparent 28%),radial-gradient(circle at 82% 74%,rgba(150,100,40,.14),transparent 32%),linear-gradient(#f2e5c4,#e9d7ab)}
 body{background:#e9d7ab}
 .btns.gps{display:grid;grid-template-columns:1fr 1fr;max-width:340px;width:100%;margin:0 auto}
 .btns.gps a{text-align:center;white-space:nowrap}
@@ -98,6 +98,9 @@ body .hero::before{animation:none}
 body .hero .names{font-size:40px}
 body .hero .small{font-size:11px}
 }
+html{scroll-snap-type:y mandatory}
+body section,body .hero{height:100vh;height:100svh;min-height:0;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always}
+body section:not(.hero){color:#1d1b12}
 @media (max-width:640px){
 html{scroll-snap-type:y mandatory}
 body section,body .hero{height:100vh;height:100svh;min-height:0;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always}
